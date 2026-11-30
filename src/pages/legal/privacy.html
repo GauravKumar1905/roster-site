@@ -19,7 +19,7 @@
 <main class="doc">
   <div class="wrap doc-inner">
 
-    <p class="doc-meta">Last updated 26 November 2026</p>
+    <p class="doc-meta">Last updated 29 November 2026</p>
     <h1>Privacy Policy</h1>
 
     <div class="doc-note">
@@ -71,7 +71,12 @@
       <dt>Account details</dt>
       <dd>
         Your email address and a password. Passwords are never stored in readable form — we keep
-        only a salted <code>scrypt</code> hash, and cannot recover your password.
+        only a salted <code>scrypt</code> hash, and cannot recover your password. We also record
+        when you confirmed your email address by opening the link we sent to it, and keep the
+        single-use links we send for that and for resetting your password only as hashes, deleted
+        after they expire. If you sign in with Google, we receive from Google your Google
+        account&rsquo;s email address and its account ID, and use them only to sign you in; an
+        account created that way has no password unless you set one.
       </dd>
 
       <dt>Session cookies</dt>
@@ -479,8 +484,10 @@
     <dl>
       <dt>Google (Google Ads API, Search Console API, Google Analytics Data and Admin APIs, Google OAuth)</dt>
       <dd>
-        The source of the Google Ads, Search Console and Google Analytics data, and the identity
-        provider for connecting it.
+        The source of the Google Ads, Search Console and Google Analytics data, the identity
+        provider for connecting it, and the sign-in for &ldquo;Continue with Google&rdquo;, which
+        asks only for your email address and basic profile and gives Roster no access to your ad
+        accounts.
       </dd>
 
       <dt>Meta (Marketing API, Facebook Login for Business)</dt>
@@ -499,6 +506,13 @@
       <dd>
         Hosts the Postgres database holding the rest of section 2, the text read from your files
         included.
+      </dd>
+
+      <dt>Resend</dt>
+      <dd>
+        Sends Roster&rsquo;s own emails: the link to confirm your email address, and the link to
+        reset your password when you ask for one. It receives your email address and the email
+        we send you, and nothing else about your account or your clients.
       </dd>
 
       <dt>Google Analytics</dt>
@@ -713,8 +727,9 @@
       <li>Google refresh tokens, Meta access tokens, Shopify access and refresh tokens and share-link tokens are encrypted at rest with AES-256-GCM.</li>
       <li>Messages from Shopify about a store (an uninstall, or a request to erase data) are acted on only when Shopify&rsquo;s signature over the message checks out.</li>
       <li>Passwords are stored as salted <code>scrypt</code> hashes and are not recoverable.</li>
+      <li>A new password is checked against Have I Been Pwned&rsquo;s list of passwords exposed in data breaches. Only the first five characters of the password&rsquo;s SHA-1 hash are sent; the password itself, and your email address, never leave our servers.</li>
       <li>Traffic is served over HTTPS.</li>
-      <li>Session cookies are <code>httpOnly</code> and <code>sameSite</code>, and sessions are revoked server-side on sign-out rather than left to expire.</li>
+      <li>Session cookies are <code>httpOnly</code> and <code>sameSite</code>, and sessions are revoked server-side on sign-out rather than left to expire. We store only a hash of each session&rsquo;s token, and Settings can sign you out of every device at once.</li>
       <li>Each client's data is scoped to its owning account in the database query itself, so a mistaken identifier returns nothing rather than another agency's records.</li>
     </ul>
     <p>
