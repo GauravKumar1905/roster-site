@@ -692,6 +692,30 @@ code {
   color: var(--fg-soft);
 }
 
+/* the cookie and subprocessor lists: a plain table that scrolls on its own on a phone */
+.doc-table {
+  overflow-x: auto;
+  margin: 0 0 18px;
+}
+
+.doc table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14.5px;
+}
+
+.doc th,
+.doc td {
+  text-align: left;
+  vertical-align: top;
+  padding: 8px 10px;
+  border-bottom: 1px solid var(--rule);
+}
+
+.doc th {
+  font-weight: 600;
+}
+
 /* long addresses, such as an OAuth scope, break rather than push a phone's page sideways */
 .doc code {
   overflow-wrap: anywhere;
