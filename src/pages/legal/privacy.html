@@ -19,7 +19,7 @@
 <main class="doc">
   <div class="wrap doc-inner">
 
-    <p class="doc-meta">Last updated 29 November 2026</p>
+    <p class="doc-meta">Last updated 1 December 2026</p>
     <h1>Privacy Policy</h1>
 
     <div class="doc-note">
@@ -182,7 +182,8 @@
       <dd>
         If you connect a client&rsquo;s Shopify store: its address (<em>yourstore</em>.myshopify.com),
         its name, currency and time zone, the permissions the store granted Roster, which of your
-        clients it is for, when it was connected and when Roster last read it. Shopify grants access
+        clients it is for, when it was connected and when Roster last read it; and, for each order,
+        the record section 5 describes, with no names, emails, phone numbers or addresses. Shopify grants access
         one store at a time, so each store is connected on its own, by someone allowed to install
         apps on it. Section 5 says what Roster reads from a store and how to remove its access.
       </dd>
@@ -438,10 +439,22 @@
       currency and on the right days.
     </p>
     <p>
-      Roster reads no individual customer or order records, and holds none. Shopify requires apps
-      that use its analytics to be approved for <em>protected customer data</em>. Roster never asks
-      Shopify for a customer&rsquo;s name, email address, phone number or address, and stores none
-      of them.
+      Once the store is chosen for one of your clients, Roster reads its orders each day and keeps
+      one record per order: its number, date, currency and amounts (total, discounts, refunds),
+      whether it was cancelled, whether it was the customer&rsquo;s first order, and the visits
+      that led to it as Shopify records them: when they happened, the page they landed on, the site
+      they came from and the campaign tags they carried. Roster keeps only the path of a landing page
+      and its campaign tags and ad click ids (such as <code>utm_campaign</code> or
+      <code>gclid</code>), and only the site a visit came from, never the rest of an address, since
+      that can carry personal details. Roster uses these records to tie the store&rsquo;s sales to
+      the ads that brought them, for your Insights and reports. Only totals worked out from them,
+      grouped by campaign, campaign tag or page, reach our AI providers, never an order record
+      (section 7).
+    </p>
+    <p>
+      Shopify counts orders as <em>protected customer data</em>, and requires apps that read them to
+      be approved for it. Roster never asks Shopify for a customer&rsquo;s name, email address, phone
+      number or address, and stores none of them.
     </p>
     <p>
       Roster&rsquo;s use of data received from Shopify complies with the Shopify API License and
@@ -454,18 +467,21 @@
     <p>You can remove Roster&rsquo;s access to a store at any time:</p>
     <ul>
       <li><strong>In Roster</strong>, Disconnect… on the store in Settings removes Roster Reporting
-        from the store and deletes the store&rsquo;s tokens and details. If another agency on Roster
+        from the store and deletes the store&rsquo;s tokens, details and order records. If another agency on Roster
         has connected the same store, the app stays installed for them, and only your connection is
         deleted.</li>
       <li><strong>In Shopify</strong>, uninstalling Roster Reporting from the store&rsquo;s admin ends
         Roster&rsquo;s access at once. Shopify tells Roster, and Roster deletes every connection to
-        that store, its tokens and details. 48 hours later Shopify asks Roster to erase the
+        that store, its tokens, details and order records. 48 hours later Shopify asks Roster to erase the
         store&rsquo;s data, and Roster deletes anything left for it.</li>
     </ul>
     <p>
-      Shopify also forwards requests from a store&rsquo;s customers to see or erase their data.
-      Roster holds no records about a store&rsquo;s customers, so there is nothing to return or
-      erase. Roster acknowledges each request to Shopify.
+      Shopify also forwards requests from a store&rsquo;s customers to see or erase their data, naming
+      the orders concerned. Roster keeps no record of the customer, so it acts on those orders: a
+      request to erase deletes their records at once, for every agency that connected the store; a
+      request to see the data is answered to the store owner within 30 days, with what Roster holds
+      for those orders. Roster keeps a note of each request, naming the store and the orders, never
+      the customer.
     </p>
 
     <h2 id="why">6. Why we process it</h2>
@@ -704,6 +720,7 @@
       <li><strong>Google refresh tokens</strong> — until you disconnect that Google account in Settings or your Roster account is deleted. A token you revoke at Google stops working at once; Roster keeps it only to tell you which login to reconnect.</li>
       <li><strong>Meta access tokens</strong> — until you disconnect that Facebook account in Settings or your Roster account is deleted. Meta stops accepting a token after 60 days, or as soon as you remove Roster at Meta; connecting again replaces it.</li>
       <li><strong>Shopify stores</strong> — the store&rsquo;s tokens and details until you disconnect it in Settings, it uninstalls Roster Reporting, or your Roster account is deleted. Deleting a client takes its store off it; the store stays connected in Settings until you disconnect it.</li>
+      <li><strong>Shopify order records</strong> — while the store is connected and chosen for the same client. Disconnecting the store, its uninstalling Roster Reporting, choosing another client for it, or deleting the client deletes them at once. A customer&rsquo;s request to erase their data, passed on by Shopify, deletes the records of the orders it names.</li>
       <li><strong>Account lists</strong> — what each Google or Facebook login can reach, until you disconnect it; each new read of the list replaces the last.</li>
       <li><strong>Meta invite requests</strong> — until your Roster account is deleted, or sooner if you ask us (section 13). Asking again adds a request, and the earlier ones are kept too.</li>
       <li><strong>Ad accounts chosen for a client</strong> — until you remove them from it, move them to another client, or delete the client.</li>
@@ -725,7 +742,7 @@
     <h2 id="security">11. Security</h2>
     <ul>
       <li>Google refresh tokens, Meta access tokens, Shopify access and refresh tokens and share-link tokens are encrypted at rest with AES-256-GCM.</li>
-      <li>Messages from Shopify about a store (an uninstall, or a request to erase data) are acted on only when Shopify&rsquo;s signature over the message checks out.</li>
+      <li>Messages from Shopify about a store (an uninstall, or a request to see or erase data) are acted on only when Shopify&rsquo;s signature over the message checks out.</li>
       <li>Passwords are stored as salted <code>scrypt</code> hashes and are not recoverable.</li>
       <li>A new password is checked against Have I Been Pwned&rsquo;s list of passwords exposed in data breaches. Only the first five characters of the password&rsquo;s SHA-1 hash are sent; the password itself, and your email address, never leave our servers.</li>
       <li>Traffic is served over HTTPS.</li>
@@ -757,7 +774,7 @@
     <ul>
       <li><strong>Meta</strong> — disconnect the Facebook account in Settings. This deletes its token and the list of ad accounts it could reach, and withdraws Roster&rsquo;s permissions at Meta (section 4).</li>
       <li><strong>Google Ads</strong> — disconnect the Google account in Settings. This deletes its token and the list of accounts it could reach; revoke Roster at Google as well to withdraw the permission there (section 3).</li>
-      <li><strong>Shopify</strong> — Disconnect… on the store in Settings, or uninstall Roster Reporting in the store&rsquo;s Shopify admin. Either deletes the store&rsquo;s tokens and details (section 5).</li>
+      <li><strong>Shopify</strong> — Disconnect… on the store in Settings, or uninstall Roster Reporting in the store&rsquo;s Shopify admin. Either deletes the store&rsquo;s tokens, details and order records (section 5).</li>
       <li><strong>A report</strong> — Delete report… on the report&rsquo;s page deletes it, with its snapshots, its note, its files and Roster&rsquo;s AI&rsquo;s work on it, Google Ads and Meta figures alike, and ends every link to it. A report Roster hasn&rsquo;t built can be cancelled there instead; it goes when its client does. Disconnecting alone leaves reports you have already made, and their figures, in place.</li>
       <li><strong>A client</strong> — delete it on its page, and everything listed at the end of section 10 goes with it.</li>
     </ul>
