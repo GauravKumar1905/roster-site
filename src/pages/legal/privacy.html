@@ -287,14 +287,23 @@
       <dd>
         When you track campaigns, Roster keeps which campaigns you picked, in which ad account and for
         which client, and the budget, target and range you set. Once a day, and when you press Check
-        now, it reads those campaigns: their status, whether their ads were approved, the
+        now, it reads those campaigns: their status, whether their ads were approved, their targeting
+        settings (places, ages, genders, ad schedule, devices, and networks or placements), the
         account&rsquo;s billing state and spending limits, spend and results, and the account&rsquo;s
         change history for them, including the name or email address Google or Meta records against
-        each change, so that changes made by your team aren&rsquo;t reported to you as news. Roster
-        keeps the latest reading, what it found and when each finding was resolved; resolved findings
-        are shown for 30 days. On Meta it also checks whether Meta switched on Advantage+ creative
-        enhancements for an ad. Stopping tracking ends the daily reads; deleting the client deletes
-        all of it.
+        each change, so that changes made by your team aren&rsquo;t reported to you as news. It sets
+        the targeting against where spend went, from the totals Roster already keeps for the
+        account: spend by country, region, age, gender, device, network or placement and hour of the
+        day, and the search terms that triggered the ads, as totals the platforms report, none of
+        which identifies a person. Where you connected the client&rsquo;s Google Analytics, it also
+        compares the visits and key events those totals record (see Google Analytics data above)
+        with the ads&rsquo; clicks and results. Each morning Roster also requests each web page the
+        tracked ads link to, once, as a visitor&rsquo;s browser would and naming itself as Roster, to
+        see that it loads; it keeps only the status code of the answer and the address the page
+        ended at, nothing of the page itself, for 30 days. Roster keeps the latest reading, what it
+        found and when each finding was resolved; resolved findings are shown for 30 days. On Meta it
+        also checks whether Meta switched on Advantage+ creative enhancements for an ad. Stopping
+        tracking ends the daily reads; deleting the client deletes all of it.
       </dd>
 
       <dt>Insights</dt>
@@ -837,6 +846,7 @@
       <li><strong>Shopify stores</strong> — the store&rsquo;s tokens and details until you disconnect it in Settings, it uninstalls Roster Reporting, or your Roster account is deleted. Deleting a client takes its store off it; the store stays connected in Settings until you disconnect it.</li>
       <li><strong>Shopify sales records</strong> — the last 25 months; older records are deleted automatically. All of a store&rsquo;s records are deleted at once when you disconnect it, it uninstalls Roster Reporting, or your Roster account is deleted.</li>
       <li><strong>Insights</strong> — until the client they are about is deleted, or you stop tracking its campaigns and delete the client.</li>
+      <li><strong>Landing page checks</strong> — each page&rsquo;s status code and final address from Campaign tracking&rsquo;s morning request, for 30 days; older ones are deleted automatically.</li>
       <li><strong>Changes you approve</strong> — the proposal, your approval, the request and the platform&rsquo;s answer, until you delete the client or your account, so you keep a record of what was done in your accounts.</li>
       <li><strong>Account lists</strong> — what each Google or Facebook login can reach, until you disconnect it; each new read of the list replaces the last.</li>
       <li><strong>Meta invite requests</strong> — until your Roster account is deleted, or sooner if you ask us (section 13). Asking again adds a request, and the earlier ones are kept too.</li>
