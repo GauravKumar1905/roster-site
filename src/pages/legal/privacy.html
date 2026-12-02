@@ -4,7 +4,7 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>Privacy Policy — Roster</title>
-<meta name="description" content="What Roster collects from Google Ads and Meta, why, who it is shared with, and how to have it deleted." />
+<meta name="description" content="What Roster collects from Google Ads, Meta, Search Console, Google Analytics and Shopify, why, who it is shared with, and how to have it deleted." />
 <link rel="canonical" href="https://useroster.xyz/privacy.html" />
 <link rel="icon" type="image/png" href="/img/logo-square-400.png" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -19,17 +19,17 @@
 <main class="doc">
   <div class="wrap doc-inner">
 
-    <p class="doc-meta">Last updated 29 November 2026</p>
+    <p class="doc-meta">Last updated 1 December 2026</p>
     <h1>Privacy Policy</h1>
 
     <div class="doc-note">
       <p>
-        Roster is a reporting and campaign setup tool for advertising agencies, for Google Ads and
-        Meta Ads. It reads Google Ads and Meta ads data on your behalf to build reports (and, if you
-        connect them, Search Console, Google Analytics and your clients&rsquo; Shopify stores), and sets up
-        new campaigns when you ask it to. It changes a Google Ads account or a Meta ad account only
-        when you ask it to set up a campaign (or, in Google Ads, a conversion action), and only after
-        you have approved that exact change. This policy explains what it stores, why, and how to get
+        Roster is a tool for advertising agencies. It reads your clients&rsquo; Google Ads and Meta
+        ads data on your behalf (and, if you connect them, Search Console, Google Analytics and your
+        clients&rsquo; Shopify stores) to build reports, track the campaigns you choose, and point out
+        what is worth acting on. It sets up campaigns when you ask it to. It changes a Google Ads
+        account or a Meta ad account only after you have seen and approved that exact change, and
+        never on its own. This policy explains what it stores, why, who it reaches, and how to get
         rid of it.
       </p>
     </div>
@@ -58,11 +58,15 @@
       Roster is a product of Unboundads Private Limited (CIN U73100HR2024PTC124466), a company
       registered at 1905, Sector 4, Rewari, Haryana 123401, India (&ldquo;we&rdquo;, &ldquo;us&rdquo;).
       We are the data controller for the account information described below. For the Google Ads,
-      Search Console, Google Analytics, Meta and Shopify data you bring into Roster, you are the controller and we act as a
-      processor on your instructions.
+      Search Console, Google Analytics, Meta and Shopify data you bring into Roster, you (your
+      agency, or the client you act for) are the controller and we act as a processor on your
+      instructions, and as a &ldquo;service provider&rdquo; under US state privacy laws. Our
+      <a href="/dpa.html">Data Processing Agreement</a> sets out those terms and lists everyone who
+      processes data for us. If you are a client of an agency that uses Roster, please contact your
+      agency first; we will help it answer you.
     </p>
     <p>
-      Questions, requests and complaints go to
+      Questions, requests and complaints go to our grievance and data protection contact at
       <a href="mailto:support@useroster.xyz">support@useroster.xyz</a>.
     </p>
 
@@ -91,7 +95,7 @@
         Google Analytics sets a cookie that gives your browser a random identifier, so that the
         pages you open in one visit are recognisable as one visit rather than as several unrelated
         strangers. It holds a random number and nothing else — not your name, not your email, and
-        nothing typed into Roster. Section 8 says what it is for, and how to refuse it.
+        nothing typed into Roster. Section 9 says what it is for, and how to refuse it.
       </dd>
 
       <dt>Client details</dt>
@@ -184,7 +188,19 @@
         its name, currency and time zone, the permissions the store granted Roster, which of your
         clients it is for, when it was connected and when Roster last read it. Shopify grants access
         one store at a time, so each store is connected on its own, by someone allowed to install
-        apps on it. Section 5 says what Roster reads from a store and how to remove its access.
+        apps on it.
+      </dd>
+
+      <dt>Shopify sales records</dt>
+      <dd>
+        For a connected store, one record per order, so that reports and Insights can set sales
+        against ad spend: the order&rsquo;s date and time, currency, totals, discounts, tax,
+        shipping, units, refunds, whether it was the customer&rsquo;s first order, the sales channel,
+        and the page the visit landed on, with only its advertising tags kept (such as
+        <code>utm_source</code>, <code>gclid</code> or <code>fbclid</code>), and the
+        store&rsquo;s products and their prices. These records hold no customer&rsquo;s name, email
+        address, phone number, postal address or customer ID. Section 5 says what Roster reads and
+        how to remove it.
       </dd>
 
       <dt>Campaigns you set up</dt>
@@ -276,8 +292,28 @@
         change history for them, including the name or email address Google or Meta records against
         each change, so that changes made by your team aren&rsquo;t reported to you as news. Roster
         keeps the latest reading, what it found and when each finding was resolved; resolved findings
-        are shown for 30 days. Stopping tracking ends the daily reads; deleting the client deletes
+        are shown for 30 days. On Meta it also checks whether Meta switched on Advantage+ creative
+        enhancements for an ad. Stopping tracking ends the daily reads; deleting the client deletes
         all of it.
+      </dd>
+
+      <dt>Insights</dt>
+      <dd>
+        For the campaigns you track, Roster reads their figures over time (and, where you connected
+        them, Google Analytics totals and Shopify sales records for the same client) and points out
+        what looks worth acting on: an insight, with the figures behind it, what it might be worth,
+        and the change it suggests. It keeps each insight, whether you marked it done, not useful or
+        asked about it, and, 14 days after you mark one done, the figures from before and after, so
+        you can see what the change did.
+      </dd>
+
+      <dt>Changes you approve</dt>
+      <dd>
+        When Roster proposes a change to an ad account (section 3 and section 4 list the kinds it
+        can make), it keeps the proposal: what it is about, where it came from, the exact change,
+        the value before, its risk and how to undo it. When you approve it, Roster keeps who
+        approved it and when, the exact request sent, Google&rsquo;s or Meta&rsquo;s answer, and
+        any undo. This is your record of what Roster did in your accounts.
       </dd>
 
       <dt>Work with Roster&rsquo;s AI</dt>
@@ -331,29 +367,42 @@
       or Google Analytics. Their tokens are stored encrypted in the same way.
     </p>
     <p>
-      Roster requests the <code>https://www.googleapis.com/auth/adwords</code> scope, which Google
-      classes as sensitive, plus your Google account email address. The <code>adwords</code> scope
-      permits changes. Roster makes one kind: when you ask it to set up a campaign or a conversion
-      action, it shows you exactly what it will create, has Google check it without creating
-      anything, and creates it only after you approve it in that form. Campaigns are created paused,
-      so nothing runs or spends until you switch it on in Google Ads. Roster never edits, pauses,
-      removes or switches on anything in your account.
+      Roster requests the <code>https://www.googleapis.com/auth/adwords</code> scope, plus your
+      Google account email address. The <code>adwords</code> scope permits changes. Every change
+      Roster makes follows the same rule: it shows you the exact change, with the value before and
+      after; it reads the account again and has Google check the change without applying it; it
+      applies it only after you approve it in that form; and it records it (section 2), with how to
+      undo it where Google allows. Roster never makes a change on its own, on a schedule, or because
+      an AI decided to.
+    </p>
+    <p>
+      The changes Roster can make in Google Ads today are: setting up a campaign, with its ad
+      groups, keywords and ads, created paused so that nothing runs or spends until you switch it
+      on; and setting up a conversion action. Roster does not edit, pause, remove or switch on
+      anything else in your account. When Roster adds a new kind of change, we will list it here,
+      and tell you by email, before it is available to you.
     </p>
     <p>
       To tell you whether your Google login can make changes in an account at all, Roster sends
       Google a request that Google checks and then discards, changing nothing.
     </p>
     <p>
-      Roster's use of information received from Google APIs adheres to the
+      Roster's use and transfer to any other app of information received from Google APIs will
+      adhere to the
       <a href="https://developers.google.com/terms/api-services-user-data-policy" rel="noopener">Google API Services User Data Policy</a>,
-      including its Limited Use requirements. Specifically, we do not use Google user data for
-      advertising, we do not sell it, we do not transfer it except as described in section 7, and
-      we do not allow humans to read it except where you have asked us to for support, where it is
-      necessary for security or to comply with law, or where the data is aggregated and
-      de-identified. We do not use Google user data, or anything derived from it, to develop,
-      improve or train generalised or non-personalised AI or machine-learning models ourselves. What
-      Roster&rsquo;s AI sends to our AI providers, and what their terms allow them to do with it, is
-      in section 7.
+      including the Limited Use requirements. Specifically: we use Google user data only to provide
+      and improve the features you see in Roster (reports, tracking, Insights, and the campaigns and
+      changes you approve); we do not use it for advertising; we do not sell it; we transfer it only
+      as described in section 7, to provide those features; and we do not allow humans to read it
+      except with your agreement (for example when you ask us for support), where it is necessary
+      for security or to comply with law, or where the data is aggregated and used for internal
+      operations. Google user data, and anything derived from it, is not used to develop, improve or
+      train generalised or non-personalised AI or machine-learning models, by us or by our AI
+      providers (section 7).
+    </p>
+    <p>
+      If we change how Roster uses Google user data, we will update this policy and ask for your
+      consent again before the new use applies to you.
     </p>
     <p>
       You can revoke Roster's access at any time from your
@@ -378,21 +427,26 @@
       Roster requests these permissions: <code>ads_read</code>, to read the performance of the ad
       accounts you choose; <code>business_management</code>, to find the ad accounts held in your
       business portfolios so that you can choose among them (it permits changes to a portfolio;
-      Roster only reads it); <code>ads_management</code>, to set up the campaigns you approve, and
+      Roster only reads it); <code>ads_management</code>, to make the changes you approve, and
       to see which Instagram accounts an ad account&rsquo;s ads can run as; and
       <code>pages_show_list</code> and <code>pages_read_engagement</code>, to see which Facebook
       Pages an ad account can advertise as, so that its ads run as the right one.
     </p>
     <p>
-      Roster makes one kind of change: when you ask it to set up a campaign, it shows you exactly
-      what it will create — every ad set and every ad — has Meta check the campaign without creating
-      it, and creates it only after you approve it in that form. The campaign, its ad sets and ads
-      are created paused, so nothing runs or spends until you switch it on in Meta Ads Manager. Its
-      images and videos are added to the ad account&rsquo;s media library, where Meta keeps them.
-      If Meta refuses part of a campaign while Roster is creating it, Roster removes the paused
-      campaign it had just started, and nothing else. Roster never edits, pauses, removes or
-      switches on anything else in your ad accounts, Pages, Instagram accounts or business
-      portfolios.
+      Every change Roster makes in Meta follows the same rule as in Google Ads (section 3): you see
+      the exact change, Meta checks it where Meta offers a check, Roster applies it only after you
+      approve it, and it is recorded, with how to undo it where Meta allows. Roster never makes a
+      change on its own.
+    </p>
+    <p>
+      The changes Roster can make in Meta today are: setting up a campaign, with every ad set and
+      ad, created paused so that nothing runs or spends until you switch it on in Meta Ads Manager.
+      Its images and videos are added to the ad account&rsquo;s media library, where Meta keeps
+      them. If Meta refuses part of a campaign while Roster is creating it, Roster removes the paused
+      campaign it had just started, and nothing else. Roster does not edit, pause, remove or switch
+      on anything else in your ad accounts, Pages, Instagram accounts or business portfolios. When
+      Roster adds a new kind of change, we will list it here, and tell you by email, before it is
+      available to you.
     </p>
     <p>
       To tell you whether your Meta login can make changes in an ad account at all, Roster sends
@@ -401,11 +455,14 @@
     <p>
       Roster's use of data received from Meta complies with the
       <a href="https://developers.facebook.com/terms/" rel="noopener">Meta Platform Terms</a>.
-      We use it only to produce your reports and to set up the campaigns you approve. We do not sell or license it, use it for
-      advertising, use it to build profiles of people, or transfer it except as described in
-      section 7, and we do not allow humans to read it except where you have asked us to for
-      support, where it is necessary for security or to comply with law, or where the data is
-      aggregated and de-identified.
+      We use it only for the agency and client whose ad accounts it comes from, and only to produce
+      their reports, tracking and Insights and to make the changes they approve. We do not sell or
+      license it, use it for advertising or retargeting, use it to build profiles of people, compare
+      one client&rsquo;s data with another&rsquo;s, use it to train AI or machine-learning models, or
+      transfer it except as described in section 7, and we do not allow humans to read it except
+      where you have asked us to for support, where it is necessary for security or to comply with
+      law, or where the data is aggregated and de-identified. Section 13 says, step by step, how to
+      have Meta data deleted.
     </p>
     <p>
       You can remove Roster's access at any time by disconnecting that Facebook account in Settings
@@ -427,57 +484,78 @@
       doesn&rsquo;t lapse; if Shopify refuses a renewal, Settings asks you to reconnect the store.
     </p>
     <p>
-      Roster requests three permissions, all of them read-only: <code>read_reports</code>, to read
-      the store&rsquo;s analytics through ShopifyQL; <code>read_orders</code>; and
-      <code>read_products</code>. Roster never changes anything in a store: no products, orders,
-      customers, discounts, themes or settings.
+      Roster requests these permissions, all of them read-only: <code>read_orders</code> and
+      <code>read_all_orders</code>, to read the store&rsquo;s orders and refunds, including orders
+      older than 60 days; and <code>read_products</code>, to read its products and prices. Roster
+      never changes anything in a store: no products, orders, customers, discounts, themes or
+      settings.
     </p>
     <p>
       When the store is connected, and again whenever you reconnect it, Roster reads the
       store&rsquo;s name, currency and time zone, so that reports show its figures in the right
-      currency and on the right days.
+      currency and on the right days. It then reads up to 25 months of past orders once, and after
+      that reads new and changed orders every hour and again each night. When an order changes,
+      Shopify tells Roster only the order&rsquo;s number and when it changed, and Roster reads the
+      order itself on its next read.
     </p>
     <p>
-      Roster reads no individual customer or order records, and holds none. Shopify requires apps
-      that use its analytics to be approved for <em>protected customer data</em>. Roster never asks
-      Shopify for a customer&rsquo;s name, email address, phone number or address, and stores none
-      of them.
+      From each order Roster keeps the sales record described in section 2. Orders are
+      <em>protected customer data</em> under Shopify&rsquo;s rules, and Roster keeps the least of
+      it that reports need: it never asks Shopify for a customer&rsquo;s name, email address, phone
+      number or postal address, and stores none of them. The page a visit landed on is kept with
+      only its advertising tags; everything else in its web address, which can carry an email
+      address or a token, is removed before it is saved.
     </p>
     <p>
-      Roster&rsquo;s use of data received from Shopify complies with the Shopify API License and
-      Terms of Use. We use it only to produce your reports. We do not sell or license it, use it for
-      advertising, use it to build profiles of people, or transfer it except as described in
-      section 7, and we do not allow humans to read it except where you have asked us to for
-      support, where it is necessary for security or to comply with law, or where the data is
-      aggregated and de-identified.
+      Roster&rsquo;s use of data received from Shopify complies with the
+      <a href="https://www.shopify.com/legal/api-terms" rel="noopener">Shopify API License and Terms of Use</a>.
+      The store&rsquo;s data remains the merchant&rsquo;s, under Shopify&rsquo;s terms; Roster
+      claims no ownership of it. We use it only for the agency and store it comes from, to produce
+      that store&rsquo;s reports and Insights. We do not sell, rent or transfer it, or any anonymous,
+      aggregate or derived form of it, except to the processors in section 7 who serve Roster; we do
+      not use it for advertising, to build profiles of people, to compare one store with others, or
+      to contact a store&rsquo;s customers; and neither we nor our AI providers use it to train or
+      improve AI or machine-learning models. We do not allow humans to read it except where you
+      have asked us to for support, where it is necessary for security or to comply with law, or
+      where the data is aggregated and de-identified.
     </p>
     <p>You can remove Roster&rsquo;s access to a store at any time:</p>
     <ul>
       <li><strong>In Roster</strong>, Disconnect… on the store in Settings removes Roster Reporting
-        from the store and deletes the store&rsquo;s tokens and details. If another agency on Roster
-        has connected the same store, the app stays installed for them, and only your connection is
-        deleted.</li>
+        from the store and at once deletes the store&rsquo;s tokens, details and sales records. If
+        another agency on Roster has connected the same store, the app stays installed for them, and
+        only your connection and your copy are deleted.</li>
       <li><strong>In Shopify</strong>, uninstalling Roster Reporting from the store&rsquo;s admin ends
-        Roster&rsquo;s access at once. Shopify tells Roster, and Roster deletes every connection to
-        that store, its tokens and details. 48 hours later Shopify asks Roster to erase the
-        store&rsquo;s data, and Roster deletes anything left for it.</li>
+        Roster&rsquo;s access at once. Shopify tells Roster, and Roster at once deletes every
+        connection to that store, its tokens, details and sales records. 48 hours later Shopify asks
+        Roster to erase the store&rsquo;s data, and Roster deletes anything left for it. In every
+        case nothing is kept longer than 30 days after an uninstall.</li>
     </ul>
     <p>
-      Shopify also forwards requests from a store&rsquo;s customers to see or erase their data.
-      Roster holds no records about a store&rsquo;s customers, so there is nothing to return or
-      erase. Roster acknowledges each request to Shopify.
+      Reports you already made keep their totals (for example, a month&rsquo;s sales), which hold
+      no order or customer details, until you delete the report or its client.
+    </p>
+    <p>
+      Shopify also forwards requests from a store&rsquo;s customers. When a customer asks to see
+      their data, Roster tells the store what it holds about that customer&rsquo;s orders; when a
+      customer asks to be erased, Roster deletes the sales records of the orders Shopify names.
     </p>
 
     <h2 id="why">6. Why we process it</h2>
     <ul>
-      <li><strong>To provide the service</strong> — signing you in, fetching your Google Ads and Meta figures and rendering reports, connecting the Shopify stores you choose, and setting up the campaigns and conversion actions you approve. This is necessary to perform our contract with you.</li>
+      <li><strong>To provide the service</strong> — signing you in, reading the figures from the accounts, sites and stores you connect, rendering reports, tracking the campaigns you choose, producing Insights, and making the changes you approve. This is necessary to perform our contract with you.</li>
       <li><strong>To keep the service secure</strong> — session handling, abuse prevention and audit. This is our legitimate interest.</li>
       <li><strong>To run and improve the product</strong> — a record, made by our own servers, of what is done inside Roster: the actions taken in the signed-in dashboard and each step Roster&rsquo;s AI takes, as described in section 9. This is necessary to provide the service and is our legitimate interest; it does not depend on consent.</li>
       <li><strong>To understand how the product is used</strong> — usage analytics with Google Analytics, as described in section 9. Where the law requires consent for the analytics cookie, that is our basis for it, and you can withdraw it at any time.</li>
       <li><strong>To meet legal obligations</strong> — where we are required to retain or disclose information.</li>
     </ul>
     <p>We do not use your data to train machine learning models, and we do not sell it. Our AI
-    providers&rsquo; terms are in section 7.</p>
+    providers do not train on it either (section 7).</p>
+    <p>
+      Roster makes no decision about a person that has legal or similarly significant effects.
+      Insights and drafts from Roster&rsquo;s AI are suggestions: nothing changes in an account
+      until a person approves it.
+    </p>
 
     <h2 id="sharing">7. Who we share it with</h2>
     <p>We use a small number of processors, each only for the function named:</p>
@@ -522,28 +600,55 @@
         section 9.
       </dd>
 
-      <dt>Our AI providers: NVIDIA, Google (Gemini API) and Groq</dt>
+      <dt>Our AI model providers</dt>
       <dd>
-        Roster&rsquo;s AI runs on open models through NVIDIA&rsquo;s API catalog, and when those are
-        busy or have used up their allowance, on Google&rsquo;s Gemini models through the Gemini API,
-        or on open models run by Groq. To build a report or draft a campaign with you, or to answer a
-        question about one, the provider that answers receives what
-        that piece of work covers: the account and campaign names and IDs, and the figures Roster
-        reads for it — Google Ads and Meta performance figures, Search Console search figures and
-        Google Analytics totals — together with the report definition or campaign draft, the
+        Roster&rsquo;s AI runs on large language models from established AI model providers, used
+        through their paid business APIs. Who they are, and where they process data, is listed in
+        our <a href="/dpa.html#subprocessors">Data Processing Agreement</a>. To build a report, draft
+        a campaign, produce an insight or answer a question, the provider that answers receives what that piece
+        of work covers: the account and campaign names and IDs, and the figures Roster reads for it —
+        Google Ads and Meta performance figures, Search Console search figures, Google Analytics
+        totals and Shopify sales totals — together with the report definition or campaign draft, the
         account structure they are based on, the note you wrote, your answers to its questions, and
         the files, client profile, campaign comments and tracking findings it reads; to draft a
-        client&rsquo;s profile, the text of the website pages it reads. We use these services on their
-        free tiers, under each provider&rsquo;s own terms for them. Google&rsquo;s terms for the
-        Gemini API&rsquo;s free tier allow Google to use what it receives to improve its products,
-        and people at Google may read it. NVIDIA and Groq process it under their own terms for their
-        free services. No Google or Meta token, password or share link is ever sent to any of
-        them.
+        client&rsquo;s profile, the text of the website pages it reads. Each provider processes it only
+        to answer Roster, under contract terms that forbid it to use the data to train or improve its
+        models, and keeps it only for a limited time to detect abuse. No Google, Meta or Shopify
+        token, password or share link is ever sent to any of them.
       </dd>
     </dl>
     <p>
-      We may also disclose information if compelled by law, or as part of a merger or acquisition,
-      in which case we will tell you before your data becomes subject to a different policy.
+      Each processor above is bound by contract to use your data only to provide its service to
+      Roster. The current list, with where each one processes data, is in our
+      <a href="/dpa.html#subprocessors">Data Processing Agreement</a>; we update it before adding a
+      new one. We may also disclose information if compelled by law, or as part of a merger or
+      acquisition, in which case we will tell you before your data becomes subject to a different
+      policy.
+    </p>
+
+    <h3>Roster&rsquo;s AI</h3>
+    <p>
+      Roster&rsquo;s AI drafts reports, campaigns and client profiles, writes Insights, and answers
+      your questions. What it writes is a suggestion for you to check, and it never applies a change
+      by itself: every change goes through the rule in sections 3 and 4.
+    </p>
+    <p>
+      By connecting an account, site or store and using Roster&rsquo;s AI features, you agree that
+      the data described above is sent to our AI providers to do that work. If you connect an
+      account or store on behalf of a client, you confirm that the client has agreed to this too
+      (our <a href="/terms.html#platforms">Terms</a> ask you to get that agreement). Neither we nor
+      our AI providers use any of it to train or improve AI models.
+    </p>
+
+    <h3>Where your data is processed</h3>
+    <p>
+      Roster is run from India. Its application, files and database are hosted in Singapore
+      (Google Cloud and Neon, region <code>asia-southeast1</code>), and our email and AI providers
+      process data in the United States. None of these countries has an adequacy decision from the
+      European Commission or the UK. When personal data from the European Economic Area, the UK or
+      Switzerland is transferred to them, we rely on the European Commission&rsquo;s Standard
+      Contractual Clauses and the UK&rsquo;s International Data Transfer Addendum, which are part of
+      our <a href="/dpa.html">Data Processing Agreement</a>. You can ask us for a copy.
     </p>
 
     <h2 id="links">8. Shared report links</h2>
@@ -662,9 +767,26 @@
       </li>
     </ul>
     <p>
-      The cookies Roster sets itself are the two described in section 2 — your sign-in session and
-      the short-lived one used while connecting Google or Meta. Both are strictly necessary to log in at
-      all, and neither is used for measurement.
+      The cookies Roster sets itself are described in section 2 — your sign-in session and the
+      short-lived ones used while connecting Google, Meta or a Shopify store. All are strictly
+      necessary to log in or connect at all, and none is used for measurement.
+    </p>
+    <h3>Every cookie, in one place</h3>
+    <div class="doc-table"><table>
+      <thead>
+        <tr><th>Cookie</th><th>Set by</th><th>What for</th><th>How long</th></tr>
+      </thead>
+      <tbody>
+        <tr><td><code>roster_session</code></td><td>Roster</td><td>Keeps you signed in. Strictly necessary.</td><td>Until you sign out or the session expires</td></tr>
+        <tr><td><code>roster_*_oauth_state</code>, <code>roster_google_signin</code></td><td>Roster</td><td>Protects connecting Google, Meta or Shopify, and signing in with Google, against request forgery. Strictly necessary.</td><td>Minutes, while you connect</td></tr>
+        <tr><td><code>roster_shopify_pending</code></td><td>Roster</td><td>Holds a store you installed Roster on until you sign in and confirm it. Strictly necessary.</td><td>10 minutes</td></tr>
+        <tr><td><code>_ga</code>, <code>_ga_&lt;id&gt;</code></td><td>Google Analytics</td><td>Measurement, as described above. Only with your consent in the EEA, the UK and Switzerland.</td><td>Up to 2 years</td></tr>
+        <tr><td><code>roster_internal</code></td><td>This website</td><td>Keeps Roster&rsquo;s own team out of the figures. Set only on our team&rsquo;s browsers.</td><td>Until removed</td></tr>
+      </tbody>
+    </table></div>
+    <p>
+      To change your answer about analytics, use Settings in Roster, or clear this website&rsquo;s
+      data in your browser and the banner will ask again.
     </p>
     <p>
       On this website, once analytics is allowed, your browser also keeps one label saying where
@@ -704,6 +826,9 @@
       <li><strong>Google refresh tokens</strong> — until you disconnect that Google account in Settings or your Roster account is deleted. A token you revoke at Google stops working at once; Roster keeps it only to tell you which login to reconnect.</li>
       <li><strong>Meta access tokens</strong> — until you disconnect that Facebook account in Settings or your Roster account is deleted. Meta stops accepting a token after 60 days, or as soon as you remove Roster at Meta; connecting again replaces it.</li>
       <li><strong>Shopify stores</strong> — the store&rsquo;s tokens and details until you disconnect it in Settings, it uninstalls Roster Reporting, or your Roster account is deleted. Deleting a client takes its store off it; the store stays connected in Settings until you disconnect it.</li>
+      <li><strong>Shopify sales records</strong> — the last 25 months; older records are deleted automatically. All of a store&rsquo;s records are deleted at once when you disconnect it, it uninstalls Roster Reporting, or your Roster account is deleted.</li>
+      <li><strong>Insights</strong> — until the client they are about is deleted, or you stop tracking its campaigns and delete the client.</li>
+      <li><strong>Changes you approve</strong> — the proposal, your approval, the request and the platform&rsquo;s answer, until you delete the client or your account, so you keep a record of what was done in your accounts.</li>
       <li><strong>Account lists</strong> — what each Google or Facebook login can reach, until you disconnect it; each new read of the list replaces the last.</li>
       <li><strong>Meta invite requests</strong> — until your Roster account is deleted, or sooner if you ask us (section 13). Asking again adds a request, and the earlier ones are kept too.</li>
       <li><strong>Ad accounts chosen for a client</strong> — until you remove them from it, move them to another client, or delete the client.</li>
@@ -728,7 +853,7 @@
       <li>Messages from Shopify about a store (an uninstall, or a request to erase data) are acted on only when Shopify&rsquo;s signature over the message checks out.</li>
       <li>Passwords are stored as salted <code>scrypt</code> hashes and are not recoverable.</li>
       <li>A new password is checked against Have I Been Pwned&rsquo;s list of passwords exposed in data breaches. Only the first five characters of the password&rsquo;s SHA-1 hash are sent; the password itself, and your email address, never leave our servers.</li>
-      <li>Traffic is served over HTTPS.</li>
+      <li>Traffic is served over HTTPS, with TLS 1.2 or newer.</li>
       <li>Session cookies are <code>httpOnly</code> and <code>sameSite</code>, and sessions are revoked server-side on sign-out rather than left to expire. We store only a hash of each session&rsquo;s token, and Settings can sign you out of every device at once.</li>
       <li>Each client's data is scoped to its owning account in the database query itself, so a mistaken identifier returns nothing rather than another agency's records.</li>
     </ul>
@@ -737,14 +862,30 @@
       <a href="mailto:support@useroster.xyz">support@useroster.xyz</a> before disclosing
       it publicly.
     </p>
+    <p>
+      If a breach affects your data, we will tell you without undue delay, and within 48 hours of
+      becoming aware of it, with what we know and what we are doing. We also tell the authorities
+      and platforms that require it within their deadlines: for example, India&rsquo;s CERT-In within
+      6 hours, Shopify within 24 hours for store data, Meta as soon as practicable, and a supervisory
+      authority within 72 hours where the GDPR applies.
+    </p>
 
     <h2 id="rights">12. Your rights</h2>
+    <p>Depending on where you live, you may have the right to:</p>
+    <ul>
+      <li>see the personal data we hold about you, and get a copy of it to take elsewhere;</li>
+      <li>have it corrected, completed or deleted;</li>
+      <li>restrict how we use it, or object to a use, including any direct marketing;</li>
+      <li>withdraw a consent you gave, such as to analytics cookies, without affecting what was done before;</li>
+      <li>name someone to exercise these rights for you if you die or cannot act (in India);</li>
+      <li>complain to us, and to your data protection authority.</li>
+    </ul>
     <p>
-      Depending on where you live, you may have the right to access, correct, export, restrict or
-      delete your personal data, to object to processing, and to complain to a supervisory
-      authority. To exercise any of these, email
+      To exercise any of these, email our grievance and data protection contact at
       <a href="mailto:support@useroster.xyz">support@useroster.xyz</a>. We will respond
-      within 30 days.
+      within 30 days. If your data reached Roster through an agency (for example, you are a
+      client of one, or a customer of a client&rsquo;s store), the agency decides what happens to
+      it; ask the agency, and we will help it answer you.
     </p>
     <p>
       One practical note: a single Roster login may be shared by several people at your agency, so
@@ -757,7 +898,7 @@
     <ul>
       <li><strong>Meta</strong> — disconnect the Facebook account in Settings. This deletes its token and the list of ad accounts it could reach, and withdraws Roster&rsquo;s permissions at Meta (section 4).</li>
       <li><strong>Google Ads</strong> — disconnect the Google account in Settings. This deletes its token and the list of accounts it could reach; revoke Roster at Google as well to withdraw the permission there (section 3).</li>
-      <li><strong>Shopify</strong> — Disconnect… on the store in Settings, or uninstall Roster Reporting in the store&rsquo;s Shopify admin. Either deletes the store&rsquo;s tokens and details (section 5).</li>
+      <li><strong>Shopify</strong> — Disconnect… on the store in Settings, or uninstall Roster Reporting in the store&rsquo;s Shopify admin. Either deletes the store&rsquo;s tokens, details and sales records at once (section 5).</li>
       <li><strong>A report</strong> — Delete report… on the report&rsquo;s page deletes it, with its snapshots, its note, its files and Roster&rsquo;s AI&rsquo;s work on it, Google Ads and Meta figures alike, and ends every link to it. A report Roster hasn&rsquo;t built can be cancelled there instead; it goes when its client does. Disconnecting alone leaves reports you have already made, and their figures, in place.</li>
       <li><strong>A client</strong> — delete it on its page, and everything listed at the end of section 10 goes with it.</li>
     </ul>
@@ -772,15 +913,17 @@
 
     <h2 id="children">14. Children</h2>
     <p>
-      Roster is a business tool and is not directed at anyone under 16. We do not knowingly collect
-      data from children.
+      Roster is a business tool for people aged 18 or over, and is not directed at children. We do
+      not knowingly collect data from anyone under 18.
     </p>
 
     <h2 id="changes">15. Changes</h2>
     <p>
       If we change this policy in a way that materially affects how we handle your data, we will
-      email account holders and update the date at the top. Continued use after that date means you
-      accept the revised policy.
+      email account holders and update the date at the top. Where a change uses data you connected
+      in a new way, such as a new kind of change in your ad accounts or a new use of Google user
+      data, we will ask for your consent in Roster before it applies to you. Other changes apply
+      from the date at the top.
     </p>
 
     <h2 id="contact">16. Contact</h2>
