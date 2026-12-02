@@ -539,6 +539,8 @@
       Shopify also forwards requests from a store&rsquo;s customers. When a customer asks to see
       their data, Roster tells the store what it holds about that customer&rsquo;s orders; when a
       customer asks to be erased, Roster deletes the sales records of the orders Shopify names.
+      Roster answers a request to see data within 30 days. It keeps a note of each request, naming
+      the store and the orders, never the customer.
     </p>
 
     <h2 id="why">6. Why we process it</h2>
@@ -850,7 +852,7 @@
     <h2 id="security">11. Security</h2>
     <ul>
       <li>Google refresh tokens, Meta access tokens, Shopify access and refresh tokens and share-link tokens are encrypted at rest with AES-256-GCM.</li>
-      <li>Messages from Shopify about a store (an uninstall, or a request to erase data) are acted on only when Shopify&rsquo;s signature over the message checks out.</li>
+      <li>Messages from Shopify about a store (an uninstall, or a request to see or erase data) are acted on only when Shopify&rsquo;s signature over the message checks out.</li>
       <li>Passwords are stored as salted <code>scrypt</code> hashes and are not recoverable.</li>
       <li>A new password is checked against Have I Been Pwned&rsquo;s list of passwords exposed in data breaches. Only the first five characters of the password&rsquo;s SHA-1 hash are sent; the password itself, and your email address, never leave our servers.</li>
       <li>Traffic is served over HTTPS, with TLS 1.2 or newer.</li>
